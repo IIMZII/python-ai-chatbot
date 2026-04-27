@@ -1,0 +1,49 @@
+# python-ai-chatbot
+# A simple Python chatbot using keyword matching
+
+def chatbot_response(user_input):
+    user_input = user_input.lower()
+
+    if "hello" in user_input or "hi" in user_input:
+        return "Hello! How can I help you today?"
+
+    elif "your name" in user_input:
+        return "I am a simple AI chatbot made with Python."
+
+    elif "ai" in user_input or "artificial intelligence" in user_input:
+        return "Artificial Intelligence is technology that allows computers to learn and make decisions."
+
+    elif "python" in user_input:
+        return "Python is a popular programming language used in AI, machine learning, and software development."
+
+    elif "mbzuai" in user_input:
+        return "MBZUAI is a university focused on Artificial Intelligence and advanced technology."
+
+    elif "help" in user_input:
+        return "You can ask me about AI, Python, MBZUAI, or programming."
+
+    elif "bye" in user_input or "exit" in user_input or "quit" in user_input:
+        return "Goodbye! Keep learning AI and Python."
+
+    else:
+        return "Sorry, I do not understand that yet. I am still learning."
+
+
+def main():
+    print("===================================")
+    print("      Python AI Chatbot")
+    print("===================================")
+    print("Type 'bye' to exit.\n")
+
+    while True:
+        user_input = input("You: ")
+
+        response = chatbot_response(user_input)
+        print("Bot:", response)
+
+        if user_input.lower() in ["bye", "exit", "quit"]:
+            break
+
+
+if __name__ == "__main__":
+    main()
